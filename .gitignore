@@ -1,0 +1,8 @@
+## .gitignore actualizado
+.venv/
+media/
+__pycache__/
+*.mp4
+*.gif
+*.aux
+*.log
